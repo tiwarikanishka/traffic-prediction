@@ -1,8 +1,9 @@
-# full local development (pipeline + API + dashboard)
-pandas>=2.0
-numpy>=1.24
+
+# Full local development (pipeline + API + dashboard)
+pandas==2.2.3
+numpy==1.26.4
 openpyxl>=3.1
-scikit-learn>=1.3
+scikit-learn==1.5.2
 xgboost>=2.0
 joblib>=1.3
 fastapi>=0.110
@@ -12,3 +13,4 @@ streamlit>=1.32
 plotly>=5.18
 requests>=2.31
 pytest>=8.0
+
