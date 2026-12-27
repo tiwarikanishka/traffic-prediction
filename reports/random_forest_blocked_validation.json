@@ -1,0 +1,164 @@
+{
+  "validation": "three-fold expanding-window time-series validation",
+  "fold_definition": "Validation windows: 8-10 Nov, 10-12 Nov, and 12-14 Nov 2026",
+  "embargo_minutes": 15,
+  "feature_count": 71,
+  "road_segments": [
+    "Chandigarh Road",
+    "Ferozepur Road",
+    "GT Road",
+    "Mall Road",
+    "Pakhowal Road"
+  ],
+  "model_parameters": {
+    "n_estimators": 80,
+    "max_depth": 12,
+    "min_samples_leaf": 20,
+    "max_features": 0.5,
+    "random_state": 42
+  },
+  "targets": {
+    "speed": {
+      "fold_metrics": [
+        {
+          "MAE": 2.1145892912860678,
+          "RMSE": 2.641487804032527,
+          "R2": 0.9123129208042439,
+          "fit_and_predict_seconds": 7.73
+        },
+        {
+          "MAE": 2.0743888520147133,
+          "RMSE": 2.5944862646975277,
+          "R2": 0.9280277528041594,
+          "fit_and_predict_seconds": 10.59
+        },
+        {
+          "MAE": 2.1189344333673454,
+          "RMSE": 2.6487555242530445,
+          "R2": 0.9174376752006826,
+          "fit_and_predict_seconds": 13.8
+        }
+      ],
+      "mean_MAE": 2.1026375255560423,
+      "mean_RMSE": 2.628243197661033,
+      "mean_R2": 0.9192594496030285
+    },
+    "congestion": {
+      "fold_metrics": [
+        {
+          "MAE": 0.03648466935471687,
+          "RMSE": 0.04591661996914022,
+          "R2": 0.9577568613848353,
+          "fit_and_predict_seconds": 8.63
+        },
+        {
+          "MAE": 0.03627713610578345,
+          "RMSE": 0.04549754156032469,
+          "R2": 0.9659798141168136,
+          "fit_and_predict_seconds": 9.93
+        },
+        {
+          "MAE": 0.03629987295734261,
+          "RMSE": 0.045524577291781713,
+          "R2": 0.9615008976107764,
+          "fit_and_predict_seconds": 13.81
+        }
+      ],
+      "mean_MAE": 0.03635389280594764,
+      "mean_RMSE": 0.04564624627374888,
+      "mean_R2": 0.9617458577041417
+    }
+  },
+  "folds": [
+    {
+      "fold": "Fold 1",
+      "train_rows": 50030,
+      "validation_rows": 14400,
+      "train_period": [
+        "2026-11-01 01:00:00",
+        "2026-11-07 23:45:00"
+      ],
+      "validation_period": [
+        "2026-11-08 00:00:00",
+        "2026-11-09 23:59:00"
+      ],
+      "train_cutoff": "2026-11-07 23:45:00",
+      "validation_start": "2026-11-08 00:00:00",
+      "validation_end_exclusive": "2026-11-10 00:00:00",
+      "targets": {
+        "speed": {
+          "MAE": 2.1145892912860678,
+          "RMSE": 2.641487804032527,
+          "R2": 0.9123129208042439,
+          "fit_and_predict_seconds": 7.73
+        },
+        "congestion": {
+          "MAE": 0.03648466935471687,
+          "RMSE": 0.04591661996914022,
+          "R2": 0.9577568613848353,
+          "fit_and_predict_seconds": 8.63
+        }
+      }
+    },
+    {
+      "fold": "Fold 2",
+      "train_rows": 64430,
+      "validation_rows": 14400,
+      "train_period": [
+        "2026-11-01 01:00:00",
+        "2026-11-09 23:45:00"
+      ],
+      "validation_period": [
+        "2026-11-10 00:00:00",
+        "2026-11-11 23:59:00"
+      ],
+      "train_cutoff": "2026-11-09 23:45:00",
+      "validation_start": "2026-11-10 00:00:00",
+      "validation_end_exclusive": "2026-11-12 00:00:00",
+      "targets": {
+        "speed": {
+          "MAE": 2.0743888520147133,
+          "RMSE": 2.5944862646975277,
+          "R2": 0.9280277528041594,
+          "fit_and_predict_seconds": 10.59
+        },
+        "congestion": {
+          "MAE": 0.03627713610578345,
+          "RMSE": 0.04549754156032469,
+          "R2": 0.9659798141168136,
+          "fit_and_predict_seconds": 9.93
+        }
+      }
+    },
+    {
+      "fold": "Fold 3",
+      "train_rows": 78830,
+      "validation_rows": 21450,
+      "train_period": [
+        "2026-11-01 01:00:00",
+        "2026-11-11 23:45:00"
+      ],
+      "validation_period": [
+        "2026-11-12 00:00:00",
+        "2026-11-14 23:29:00"
+      ],
+      "train_cutoff": "2026-11-11 23:45:00",
+      "validation_start": "2026-11-12 00:00:00",
+      "validation_end_exclusive": "2026-11-14 23:45:00",
+      "targets": {
+        "speed": {
+          "MAE": 2.1189344333673454,
+          "RMSE": 2.6487555242530445,
+          "R2": 0.9174376752006826,
+          "fit_and_predict_seconds": 13.8
+        },
+        "congestion": {
+          "MAE": 0.03629987295734261,
+          "RMSE": 0.045524577291781713,
+          "R2": 0.9615008976107764,
+          "fit_and_predict_seconds": 13.81
+        }
+      }
+    }
+  ]
+}

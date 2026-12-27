@@ -1,0 +1,27 @@
+{
+  "rows_raw": 100725,
+  "data_source": [
+    "SIMULATED"
+  ],
+  "dropped_bad_timestamp_or_segment": 0,
+  "invalid_values_set_to_nan": 0,
+  "duplicates_removed": 0,
+  "gaps_filled_rows": 0,
+  "rows_clean": 100725,
+  "rows_with_remaining_missing": 0,
+  "segments": [
+    "Chandigarh Road",
+    "Ferozepur Road",
+    "GT Road",
+    "Mall Road",
+    "Pakhowal Road"
+  ],
+  "period": [
+    "2026-11-01 00:00:00",
+    "2026-11-14 23:44:00"
+  ],
+  "provided_target_check": {
+    "rows_compared": 100650,
+    "max_abs_diff_vs_observed_t_plus_15": 0.0
+  }
+}

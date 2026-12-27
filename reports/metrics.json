@@ -1,0 +1,94 @@
+{
+  "split": {
+    "train_rows": 80205,
+    "test_rows": 20070,
+    "cut": "2026-11-12 04:35:12",
+    "train_cut": "2026-11-12 04:20:12",
+    "train_period": [
+      "2026-11-01 01:00:00",
+      "2026-11-12 04:20:00"
+    ],
+    "test_period": [
+      "2026-11-12 04:36:00",
+      "2026-11-14 23:29:00"
+    ]
+  },
+  "targets": {
+    "speed": {
+      "signal": "traffic_speed_kmph",
+      "best_model": "Random Forest",
+      "importance_model": "Random Forest",
+      "results": [
+        {
+          "model": "Baseline (persistence)",
+          "MAE": 3.0956013951170904,
+          "RMSE": 3.8724548257762965,
+          "R2": 0.8215653549948232,
+          "fit_seconds": 0.0
+        },
+        {
+          "model": "Linear Regression",
+          "MAE": 2.1873989215397462,
+          "RMSE": 2.7331874036733637,
+          "R2": 0.9111115605080051,
+          "fit_seconds": 0.5
+        },
+        {
+          "model": "Random Forest",
+          "MAE": 2.120587573327799,
+          "RMSE": 2.6530957730386504,
+          "R2": 0.9162446966015284,
+          "fit_seconds": 19.5
+        },
+        {
+          "model": "XGBoost",
+          "MAE": 2.1251348228169484,
+          "RMSE": 2.6597075761813014,
+          "R2": 0.9158267217844539,
+          "fit_seconds": 11.9
+        }
+      ]
+    },
+    "congestion": {
+      "signal": "congestion_index",
+      "best_model": "Random Forest",
+      "importance_model": "Random Forest",
+      "results": [
+        {
+          "model": "Baseline (persistence)",
+          "MAE": 0.056791081215744894,
+          "RMSE": 0.07102934788582956,
+          "R2": 0.9054569485552137,
+          "fit_seconds": 0.0
+        },
+        {
+          "model": "Linear Regression",
+          "MAE": 0.0388701718537417,
+          "RMSE": 0.0486209647435994,
+          "R2": 0.9557002674513478,
+          "fit_seconds": 0.6
+        },
+        {
+          "model": "Random Forest",
+          "MAE": 0.03629206533619625,
+          "RMSE": 0.04558698869024797,
+          "R2": 0.9610564291353578,
+          "fit_seconds": 11.0
+        },
+        {
+          "model": "XGBoost",
+          "MAE": 0.03655427956670211,
+          "RMSE": 0.045859476471639335,
+          "R2": 0.9605894817844549,
+          "fit_seconds": 4.4
+        }
+      ]
+    }
+  },
+  "condition": {
+    "model_accuracy": 0.899451918285999,
+    "model_macro_f1": 0.9000814696666112,
+    "baseline_accuracy": 0.844344793223717,
+    "baseline_macro_f1": 0.8413682392939968
+  }
+}
